@@ -1,0 +1,18 @@
+It's been fun hacking together a crawler, but now we're being faced with scalability challenges in doing things like crawling all of [Biosamples](http://www.norconex.com/collectors/collector-http/), and even that is relatively small in the grand scheme of things.
+
+So rather than write more custom code (though might still maintain this for a while to meet upcoming hackathons), it's time to look seriously at transitioning to an established crawler package.  Must haves are
+
+* Open-source with an osf approved license
+* Community with recent non-trivial commits by more than one person
+* Must have a reasonably active mailing list
+* Must have a recent release
+* Not written in Perl
+* Preference towards Python but other languages fine
+
+Here are the candidates:
+
+project | url | comments
+-|-|-
+heritrix | https://webarchive.jira.com/wiki/spaces/Heritrix/overview | Last release was 3.2.0 in 2014
+nutch | http://www.norconex.com/collectors/collector-http | Java, well-established, Apache, 1.x branch apparently more active than 2.x, recent releases, recent commits by more than one person
+stormcrawler | http://stormcrawler.net | Java, recent releases, fairly active mailing list, vast majority of commits by one person
