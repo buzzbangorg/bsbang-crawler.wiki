@@ -6,6 +6,7 @@ So rather than write more custom code (though might still maintain this for a wh
 * Community with recent non-trivial commits by more than one person
 * Must have a reasonably active mailing list
 * Must have a recent release
+* Ideally, should have an easy-ish way to extract JSON-LD inserted into websites that wasn't in the original html, using Selenium or similar.
 * Not written in Perl
 * Preference towards Python but other languages fine
 
