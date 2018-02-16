@@ -14,7 +14,7 @@ Here are the candidates:
 
 project | language | comments
 -|-|-
-[frontera](https://github.com/scrapinghub/frontera) | Python 2/3 | By scrapinghub, who also do scrapy, has a [json-ld extraction library](https://github.com/scrapinghub/extruct)
+[frontera](https://github.com/scrapinghub/frontera) | Python 2/3 | By scrapinghub, who also do scrapy and can optionally use scrapy, has a [json-ld extraction library](https://github.com/scrapinghub/extruct), somewhat active mailing list
 [heritrix](https://webarchive.jira.com/wiki/spaces/Heritrix/overview) | ? | Last release was 3.2.0 in 2014
 [norconex](http://www.norconex.com/collectors/collector-http) | Java | Recent releases, single committer, license unclear
 [nutch](http://www.norconex.com/collectors/collector-http) | Java | Well-established, Apache, 1.x branch apparently more active than 2.x, recent releases, recent commits by more than one person, incomplete and sometimes inaccurate document with todo placeholders
