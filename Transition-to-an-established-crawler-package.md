@@ -14,9 +14,9 @@ Here are the candidates:
 
 project | language | comments
 -|-|-
-[frontera](https://github.com/scrapinghub/frontera) | Python 2/3 |
+[frontera](https://github.com/scrapinghub/frontera) | Python 2/3 | By scrapinghub, who also do scrapy, has a [json-ld extraction library](https://github.com/scrapinghub/extruct)
 [heritrix](https://webarchive.jira.com/wiki/spaces/Heritrix/overview) | ? | Last release was 3.2.0 in 2014
 [norconex](http://www.norconex.com/collectors/collector-http) | Java | Recent releases, single committer, license unclear
-[nutch](http://www.norconex.com/collectors/collector-http) | Java | Well-established, Apache, 1.x branch apparently more active than 2.x, recent releases, recent commits by more than one person
+[nutch](http://www.norconex.com/collectors/collector-http) | Java | Well-established, Apache, 1.x branch apparently more active than 2.x, recent releases, recent commits by more than one person, incomplete and sometimes inaccurate document with todo placeholders
 [scrapy](https://scrapy.org) | Python | Backed by a company.  [No easy support of Selenium?](https://www.reddit.com/r/scrapy/comments/7wfmos/can_scrapy_use_selenium_hosted_on_a_separate/)
-[stormcrawler](http://stormcrawler.net) | Java | Recent releases, fairly active mailing list, vast majority of commits by one person
+[stormcrawler](http://stormcrawler.net) | Java | Recent releases, fairly active mailing list, vast majority of commits by one person, has a [json-ld extraction filter](https://github.com/DigitalPebble/storm-crawler/pull/501)
