@@ -1,6 +1,6 @@
 It's been fun hacking together a crawler, but now we're being faced with scalability challenges in doing things like crawling all of [Biosamples](http://www.norconex.com/collectors/collector-http/), and even that is relatively small in the grand scheme of things.
 
-So rather than write more custom code (though might still maintain this for a while to meet upcoming hackathons), it's time to look seriously at transitioning to an established crawler package.  Must haves are
+So rather than write more custom code (though might still maintain this for a while to meet upcoming hackathons), it's time to look seriously at transitioning to an established crawler package.  Very desirable haves are:
 
 * Open-source with an osf approved license
 * Community with recent non-trivial commits by more than one person
