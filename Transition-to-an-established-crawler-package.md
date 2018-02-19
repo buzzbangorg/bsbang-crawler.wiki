@@ -18,7 +18,7 @@ project | language | tried? | comments
 [heritrix](https://webarchive.jira.com/wiki/spaces/Heritrix/overview) | ? | n | The internet archive's crawler. Last release was 3.2.0 in 2014
 [norconex](http://www.norconex.com/collectors/collector-http) | Java | n | Recent releases, single committer, license unclear
 [nutch](http://www.norconex.com/collectors/collector-http) | Java | y | Well-established, Apache, 1.x branch apparently more active than 2.x, recent releases, recent commits by more than one person, incomplete and sometimes inaccurate document with todo placeholders
-[scrapy](https://scrapy.org) | Python | n | Backed by scrapinghub.  [No easy support of Selenium?](https://www.reddit.com/r/scrapy/comments/7wfmos/can_scrapy_use_selenium_hosted_on_a_separate/). Single process
+[scrapy](https://scrapy.org) | Python 2/3 | n | Backed by scrapinghub.  [No easy support of Selenium?](https://www.reddit.com/r/scrapy/comments/7wfmos/can_scrapy_use_selenium_hosted_on_a_separate/). Single process
 [stormcrawler](http://stormcrawler.net) | Java | y | Recent releases, fairly active mailing list, vast majority of commits by one person, has a [json-ld extraction filter](https://github.com/DigitalPebble/storm-crawler/pull/501). Tutorial leaves something to be desired.
 
 # Conclusion
