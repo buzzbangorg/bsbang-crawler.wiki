@@ -21,7 +21,7 @@ project | language | tried? | comments
 [scrapy](https://scrapy.org) | Python | n | Backed by scrapinghub.  [No easy support of Selenium?](https://www.reddit.com/r/scrapy/comments/7wfmos/can_scrapy_use_selenium_hosted_on_a_separate/). Single process
 [stormcrawler](http://stormcrawler.net) | Java | y | Recent releases, fairly active mailing list, vast majority of commits by one person, has a [json-ld extraction filter](https://github.com/DigitalPebble/storm-crawler/pull/501). Tutorial leaves something to be desired.
 
-=Conclusion=
+# Conclusion
 Tentatively, I'm finding Scrapy/Frontera to be the best of the bunch.  The doc for Scrapy seems very good (Frontera slightly less so but still okay), it's written in Python so can reused parts of the existing crawler as necessary, is a relatively new project so little cruft by the looks of it, and its company-backed rather than by a single individual, which I think should speak well to its longevity and community.
 
 My next (very imminent) step will be to start a new repository for exploring re-implementing this crawler using Scrapy/Frontera.
