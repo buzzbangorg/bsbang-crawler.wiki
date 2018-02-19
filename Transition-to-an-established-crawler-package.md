@@ -24,4 +24,6 @@ project | language | tried? | comments
 # Conclusion
 Tentatively, I'm finding Scrapy/Frontera to be the best of the bunch.  The doc for Scrapy seems very good (Frontera slightly less so but still okay), it's written in Python so can reused parts of the existing crawler as necessary, is a relatively new project so little cruft by the looks of it, and its company-backed rather than by a single individual, which I think should speak well to its longevity and community.
 
+If we get some funding, it may even be convenient to run scrapers in the scrapinghub cloud.
+
 My next (very imminent) step will be to start a new repository for exploring re-implementing this crawler using Scrapy/Frontera.
