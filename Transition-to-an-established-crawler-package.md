@@ -28,4 +28,4 @@ On the downsides, it's not using very tested scalability projects like Apache Ca
 
 If we get some funding, it may even be convenient to run scrapers in the scrapinghub cloud.
 
-My next (very imminent) step will be to start a new repository for exploring re-implementing this crawler using Scrapy/Frontera.
+An imminent step is to start a new repository for exploring re-implementing this crawler using Scrapy/Frontera.
