@@ -2,6 +2,7 @@
 
 * Please read this wiki and the various links to get a feel for this project.
 * Please set up the crawler and the frontend.  The crawler only fetches a very small number of pages (though beta.synbiomine.org is temporarily broken, so you may have to comment this out until I get it fixed shortly).
+* This is a project that will eventually crawl Bioschemas markup embedded in InterMine, but it is a separate set of projects from InterMine itself.
 * Please feel free to ask me (justincc AT intermine.org) any questions.
 
 # Presentation
