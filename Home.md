@@ -1,3 +1,7 @@
+# Presentation
+
+I (justincc) recently made a [presentation on Buzzbang](https://docs.google.com/presentation/d/17O8ICYNfZJwxeWj6zUdlo-zFjkrFvSb2QL5Z6nPHYcA/edit?usp=sharing) at the [Bioschemas Samples hackathon](http://bioschemas.org/meetings/2018-05_SamplesHackathon/).  At some point the relevant architectural bits will be transferred into this wiki.
+
 # State of play
 
 [schema.org](http://schema.org) is a community project to develop a set of schemas that can be embedded in webpages, in formats such as JSON-LD, RDFa and Microdata. Example schemas include `Movie`, `Store` and `Product`. Among other usecases, this embedded data can then be crawled by search engines such as Google and Yandex, and used to return useful structured results on queries (such as the information boxes you see on some Google search results).
