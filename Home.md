@@ -2,7 +2,8 @@
 
 * Please read this wiki and the various links to get a feel for this project.
 * Please set up the crawler and the frontend.  The crawler only fetches a very small number of pages (though beta.synbiomine.org is temporarily broken, so you may have to comment this out until I get it fixed shortly).
-* This is a project that will eventually crawl Bioschemas markup embedded in InterMine (only with dev instances in the GSOC timeframe), but it is a separate set of projects from InterMine itself.
+* This is a project that will eventually crawl Bioschemas markup embedded in InterMine (only with dev instances in the GSOC timeframe), but it is a separate set of projects from InterMine itself.  It's also intended that Buzzbang will crawl many other life sciences websites embedding Bioschemas information.
+* There are very few life sciences websites currently embedding Bioschemas data, and this is subject to change.  For the GSOC timeframe, the likely crawl target will be the [EBI's biosamples website](https://www.ebi.ac.uk/biosamples/).  This is much larger than any crawl target to date, so will need careful thinking about scalability.  It's not necessary that a GSOC target can complete a crawl, but that it should be capable of doing so in a reasonable timeframe given reasonable server and network resources.  That said, the results of an ongoing crawl must be searchable.
 * Please feel free to ask me (justincc AT intermine.org) any questions.
 
 # Presentation
