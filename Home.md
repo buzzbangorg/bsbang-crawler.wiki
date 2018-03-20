@@ -1,3 +1,5 @@
+# Notes to potential GSOC students
+
 # Presentation
 
 I (justincc) recently made a [presentation on Buzzbang](https://docs.google.com/presentation/d/17O8ICYNfZJwxeWj6zUdlo-zFjkrFvSb2QL5Z6nPHYcA/edit?usp=sharing) at the [Bioschemas Samples hackathon](http://bioschemas.org/meetings/2018-05_SamplesHackathon/).  At some point the relevant architectural bits will be transferred into this wiki.
@@ -23,3 +25,8 @@ Some sites have initial markup, chiefly those listed in https://github.com/justi
 
 # Related work
 * Federico has done [some parallel work on scraping Bioschemas markup with Scrapy](https://github.com/BioSchemas/bioschemas-scraper). We need to assess this and see how it could be incorporated into Buzzbang.
+
+# References
+* [Schema.org: Evolution of Structured Data on the Web](https://queue.acm.org/detail.cfm?id=2857276) - A good introduction to schema.org, the parent project to Bioscheams.
+* [Bioschemas Introduction and Update](https://drive.google.com/file/d/0Bw_p-HKWUjHoYU5RN1U3SGxjTGc/view) - Rafael Jiminez's bioschemas presentation.  Worth reviewing (unfortunately there is no paper available for bioschemas yet).
+* [Bioschemas website](https://bioschemas.org) - Worth reviewing to get a feel for what Bioschemas is.  The website is currently being updated.
