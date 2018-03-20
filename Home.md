@@ -1,3 +1,4 @@
+![](http://www.buzzbang.science/static/images/logo.png)
 # Notes for potential GSOC students
 
 * Please read this wiki and the various links to get a feel for this project.
