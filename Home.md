@@ -1,5 +1,5 @@
 ![](http://www.buzzbang.science/static/images/logo.png)
-# Presentation
+# Media
 
 * I (justincc) recently made a [presentation on Buzzbang](https://docs.google.com/presentation/d/17O8ICYNfZJwxeWj6zUdlo-zFjkrFvSb2QL5Z6nPHYcA/edit?usp=sharing) at the [Bioschemas Samples hackathon](http://bioschemas.org/meetings/2018-05_SamplesHackathon/).  At some point the relevant architectural bits will be transferred into this wiki.
 * I also [wrote a blogpost](http://justincc.org/a-buzzbang-tinged-report-on-the-ebi-bioschemas-samples-hackathon/) about this meeting.
