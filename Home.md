@@ -1,15 +1,4 @@
 ![](http://www.buzzbang.science/static/images/logo.png)
-# Notes for potential GSOC students
-
-* Please read this wiki and the various links to get a feel for this project.
-* Please set up the crawler and the frontend.  The crawler only fetches a very small number of pages (though beta.synbiomine.org is temporarily broken, so you may have to comment this out until I get it fixed shortly).
-* This is a project that will eventually crawl Bioschemas markup embedded in InterMine (only with dev instances in the GSOC timeframe), but it is a separate set of projects from InterMine itself.  It's also intended that Buzzbang will crawl many other life sciences websites embedding Bioschemas information.
-* There are very few life sciences websites currently embedding Bioschemas data, and this is subject to change.  For the GSOC timeframe, the likely crawl target will be the [EBI's biosamples website](https://www.ebi.ac.uk/biosamples/).  This is much larger than any crawl target to date, so will need careful thinking about scalability.  It's not necessary that a GSOC target can complete a crawl, but that it should be capable of doing so in a reasonable timeframe given reasonable server and network resources.  That said, the results of an ongoing crawl must be searchable.
-* We can assume that pages on the EBI site can be found via its sitemap.xml.  Therefore, in the GSOC timeframe there is no strict need for a more sophisticated link-following crawl, or one that needs to render the page in a headless web-browser before extracting the JSON-LD.  However, it would be for a proposed design to anticipate that possibility later on.
-* Bioschemas and this project are actively evolving, so expect change!  Priorities may shift and some features become more important and others much less so.  Other InterMine GSOC projects may be more stable if you prefer a more predictable environment.  However, Buzzbang allows a contribution to a developing area with relatively little existing code where there are currently few other competing projects.
-* I like design and code that are as simple as possible but not too simple.  So, focus on the present requirement (crawling, indexing and searching the large amount of JSON-LD in the EBI biosamples database), don't propose a complex design that tries to cover every possible eventuality (some of these may never occur, others may make the code more difficult to understand).  At the same time, try and be careful not to create a design that makes future extension difficult.
-* Please feel free to ask me (justincc AT intermine.org) any questions.
-
 # Presentation
 
 * I (justincc) recently made a [presentation on Buzzbang](https://docs.google.com/presentation/d/17O8ICYNfZJwxeWj6zUdlo-zFjkrFvSb2QL5Z6nPHYcA/edit?usp=sharing) at the [Bioschemas Samples hackathon](http://bioschemas.org/meetings/2018-05_SamplesHackathon/).  At some point the relevant architectural bits will be transferred into this wiki.
@@ -35,6 +24,9 @@ Buzzbang, certainly at this stage, will only crawl JSON-LD markup, no other page
 
 # Life sciences websites with Bioschemas markup
 Some sites have initial markup, chiefly those listed in https://github.com/justinccdev/bsbang-crawler/blob/dev/conf/default-targets.txt.  However, this is very limited in scope.  The most promising set of sites for initial markup are samples databases.  As shown on the [Bioschemas front page](http://bioschemas.org), there is an event on 15-16 March 2018 to introduce the Bioschemas Sample schema to [Biobanks](https://en.wikipedia.org/wiki/Biobank), for their feedback and to help them implement markup on their sites if they choose to do so.  This may result in a large amount of useful real-world markup that Buzzbang can crawl.
+
+# Archive
+[[Notes for GSOC students]] - this also contains some information about state of Bioschemas and the project that might be useful here.
 
 # Related work
 * Federico has done [some parallel work on scraping Bioschemas markup with Scrapy](https://github.com/BioSchemas/bioschemas-scraper). We need to assess this and see how it could be incorporated into the next stage of Buzzbang.
