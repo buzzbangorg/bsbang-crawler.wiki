@@ -1,4 +1,9 @@
 ![](http://www.buzzbang.science/static/images/logo.png)
+# About 
+Buzzbang is a project to enable applications to find and use Bioschemas markup, and to provide a Google-like search frontend. It is at an early alpha stage but has already been used in some prototype applications.
+
+This wiki contains the crawler part of the project.  The search engine frontend is [here](https://github.com/justinccdev/bsbang-frontend), with a live demo at http://buzzbang.science
+
 # Media
 
 * I (justincc) recently made a [presentation on Buzzbang](https://docs.google.com/presentation/d/17O8ICYNfZJwxeWj6zUdlo-zFjkrFvSb2QL5Z6nPHYcA/edit?usp=sharing) at the [Bioschemas Samples hackathon](http://bioschemas.org/meetings/2018-05_SamplesHackathon/).  At some point the relevant architectural bits will be transferred into this wiki.
