@@ -25,9 +25,8 @@ As an alpha project, bsbang-crawler is itself subject to considerable change. Un
 There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-frontend) companion project which is a very simple Google-like search engine on top of the extracted data.
 
 # Implementation
-[[Transition to an established crawler package]] - Notes on transition from the current custom crawling code to using an existing crawling package such as Scrapy.
-
-The implementation details is documented here - [[Code Pipeline]]
+* [[Architecture]]
+* [[Transition to an established crawler package]] - Notes on transition from the current custom crawling code to using an existing crawling package such as Scrapy.
 
 # Limitations
 Buzzbang, certainly at this stage, will only crawl JSON-LD markup, no other page scraping will be performed - if it isn't in the markup then it won't be extracted.  This is a deliberate design choice to keep the crawler simpler and encourage markup in Bioschemas, which is the whole point of Bioschemas.
