@@ -41,7 +41,7 @@ Some sites have initial markup, chiefly those listed in https://github.com/justi
 
 # Related work
 * Federico has done [some parallel work on scraping Bioschemas markup with Scrapy](https://github.com/BioSchemas/bioschemas-scraper). We need to assess this and see how it could be incorporated into the next stage of Buzzbang.
-* Ricardo Arcila is writing a [https://github.com/ricardoaat/bioschemas-gocrawlit](minimal crawler and extractor of Bioschemas) in Go.
+* Ricardo Arcila is writing a [minimal crawler and extractor of Bioschemas](https://github.com/ricardoaat/bioschemas-gocrawlit) in Go.
 
 # References
 * [Schema.org: Evolution of Structured Data on the Web](https://queue.acm.org/detail.cfm?id=2857276) - A good introduction to schema.org, the parent project to Bioscheams.
